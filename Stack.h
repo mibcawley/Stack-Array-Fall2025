@@ -24,6 +24,9 @@ public:
 	Stack();
 	// Class constructor.
 
+	explicit Stack(int size);
+	// explicit means dont use this constructor for int to stack type conversions
+
 	~Stack();
 	// Class de-constructor.
 
@@ -58,9 +61,12 @@ public:
 
 private:
 
-	T* data;
-    int top;
+	T* data; //dynammically allocating space
+    int top; //indicate where the top of the list is
+	int max_size; // indicates max size of stack
 };
+
+
 
 #include "Stack.cpp"
 
